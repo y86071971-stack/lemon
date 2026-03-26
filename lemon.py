@@ -4,7 +4,7 @@ from PIL import Image
 import numpy as np
 
 #load model
-model = tf.keras.models.load_model("C:/Users/PC1/Desktop/Lemon/lemon.h5")
+model = tf.keras.models.load_model("lemon.h5")
 #load image
 upload_image = st.file_uploader("select image" , type=['jpg' , 'jpeg' ,'png','JFIF'])
 class_names = ["Anthracnose","Bacterial Blight","Citrus Canker","Deficiency Leaf","Dry Leaf","Healthy Leaf","Sooty Mould","Spider Mites"]
